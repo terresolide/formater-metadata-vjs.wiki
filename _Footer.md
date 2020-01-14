@@ -1,1 +1,1 @@
-Documentation Interface for ForM@Ter metadata catalog - [ForM@Ter site](https://en.poleterresolide.fr)  ![Favicon ForM@Ter](https://www7.obs-mip.fr/wp-content-aeris/uploads/sites/4/2017/10/formater_favicon-40x40.png)
+Documentation Interface for ForM@Ter metadata catalog - [ForM@Ter](https://en.poleterresolide.fr) 
